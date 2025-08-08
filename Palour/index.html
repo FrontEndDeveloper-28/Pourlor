@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowUp - Beauty & Makeup</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #d63384;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #f8d7e5;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #d63384;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 50px 20px;
+      text-align: center;
+      background: #ffe4ec;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .hero button {
+      padding: 10px 20px;
+      background: #d63384;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .products, .tips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 15px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #d63384;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      .products, .tips {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GlowUp</h1>
+    <p>Your Glow, Your Rules 💖</p>
+  </header>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#tips">Tips</a>
+    <a href="#signup">Subscribe</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to GlowUp</h1>
+    <p>Discover the best beauty products and makeup tips curated just for you.</p>
+    <button onclick="alert('Welcome')">Shop Now</button>
+  </div>
+
+  <section class="section" id="products">
+    <h2 style="text-align:center; margin-bottom:20px;">💄 Best Sellers</h2>
+    <div class="products">
+      <div class="card">
+        <img src="./image/lipstick.jpg" alt="Lipstick">
+        <h3 style="color: red; margin-top: 10px;">Matte Lipstick</h3>
+        <p style="color: brown; margin-top: 2px;">Long-lasting vibrant colors.</p>
+      </div>
+      <div class="card">
+        <img src="./image/foundation.webp" alt="Foundation" style="height: 230px;">
+        <h3 style="color: sandybrown; margin-top: 10px;">Flawless Foundation</h3>
+        <p style="color: salmon; margin-top: 2px;">Silky smooth coverage.</p>
+      </div>
+      <div class="card">
+        <img src="./image/Eyeshadow.webp" alt="Eyeshadow">
+        <h3 style="color: rgb(169, 219, 235); margin-top: 10px;">Glam Eyeshadow</h3>
+        <p  style="color: deepskyblue; margin-top: 2px;">Blendable & bold pigments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tips">
+    <h2 style="text-align:center; margin-bottom:20px;">✨ Makeup Tips</h2>
+    <div class="tips">
+      <div class="card">
+        <h3 style="color: salmon;">Perfect Your Base</h3>
+        <p style="color: #eaa3b8;">Use a hydrating primer before applying foundation for smoother skin.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: #d63384;">Bold Eyes</h3>
+        <p style="color: #eaa3b8;">Mix shimmer and matte shadows for depth and dimension.</p>
+      </div>
+      <div class="card">
+        <h3 style="color: brown;">Long-Lasting Lip</h3>
+        <p style="color: #eaa3b8;">Apply lip liner before lipstick to prevent feathering.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="signup">
+    <h2 style="text-align:center; margin-bottom:20px;">💌 Subscribe for More Glow</h2>
+    <form style="text-align:center;">
+      <input type="email" id="email" placeholder="Enter your email" style="padding:10px;width:250px;border:1px solid #ccc;border-radius:5px;">
+      <button style="padding:10px 20px;margin-left:10px;background:#d63384;color:white;border:none;border-radius:5px;" onclick="subscribe()">Subscribe</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GlowUp Beauty. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="firebase.js"></script>
+</body>
+</html>
